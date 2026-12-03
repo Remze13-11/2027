@@ -19,9 +19,9 @@ public class RobotContainer
   // left stick forward drives away from the driver station, right stick right spins clockwise.
   private final SwerveInputStream driveAngularVelocity =
       swerve.getAngularVelocityStream(
-                () -> -driverXbox.getLeftY(),
-                () -> -driverXbox.getLeftX(),
-                () -> -driverXbox.getRightX())
+                () -> -driverXbox.getRightY(),
+                () -> -driverXbox.getRightX(),
+                () -> -driverXbox.getLeftX())
             .withDeadband(0.05)
             .withAllianceRelativeControl();
 
